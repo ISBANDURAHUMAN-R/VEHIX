@@ -11,53 +11,16 @@
 ▣ Project Structure
 
 ```text
-```text
-VEHIX/
-├── .github/
-│   └── workflows/
-├── assets/
-│   └── banner.png
-├── backend/
-│   ├── models/
-│   ├── results/
-│   ├── uploads/
-│   ├── __init__.py
-│   ├── counter.py
-│   ├── detector.py
-│   ├── main.py
-│   └── requirements.txt
-├── frontend/
-│   ├── public/
-│   ├── src/
-│   ├── index.html
-│   ├── package-lock.json
-│   ├── package.json
-│   ├── postcss.config.js
-│   ├── tailwind.config.js
-│   ├── tsconfig.json
-│   └── vite.config.ts
-├── training/
-│   └── train.py
-├── .env.example
-├── .gitignore
-├── full-setup.ps1
-├── LICENSE
-├── README.md
-└── setup-and-run.ps1
-```
+*No explicit structure section.*
 ```
 
 ❖ Key Features
 
-- Neural object detection and bounding box localization using YOLOv8 nano models.
-- Multi-class categorization isolating cars, buses, trucks, motorcycles, and bicycles.
-- Automated per-class vehicle counting and visual distribution metrics.
-- Image generation with rendered bounding boxes, labels, and percentage confidence markers.
-- Web analytics dashboard featuring donut breakdown charts and detection coordinate tables.
+*List features here.*
 
 ➵ Quick Start
 
-
+*Fast start instructions.*
 
 ⌘ REST API
 
@@ -65,10 +28,29 @@ VEHIX/
 
 ⬢ Technologies Used
 
-- **Backend & Inference:** Python 3.10+, FastAPI, Uvicorn, Ultralytics YOLOv8, OpenCV, NumPy
-- **Frontend:** React 18, TypeScript, Vite, Tailwind CSS, Recharts
+*List tech.*
 
 ➴ System Architecture
+
+```mermaid
+flowchart TD
+    Video["Traffic\nCamera\nFeed<br/>/\nSu\nrveillance Frames"] --> Ingest["FastAPI\nIngestion<br\n/>Endpoint\n"]
+    Ingest --> Pre["Image\nPreprocessing<\nbr/>(Ope\nnCV Resize)"]
+    Pre --> YOLO["Ultralytics\nYOLOv8<b\nr/>Neural\nInference"]
+    YOLO --> BBox["Bounding\nBox\n&<br/>Confidence\\nnScores"]
+    BBox --> Class["Multi-Class\nVehicle<\nbr/>(Cars,\nTrucks,\nBus)"]
+    Class --> Density["Traffic\nDensity\n&<br/>Flow\nCounter\nEngine"]
+    Density --> API["FastAPI\nTelemetry<br\n/>+\nAnnotated Frames"]
+    API --> UI["React 18\n&\nRecharts<br/>Analyt\nics\nDashboard"]
+```
+
+```mermaid
+flowchart LR
+    Upload["Upload\nImage\nor<br/>Video\nFrame"] --> Detect["Run\nYOLOv8\nNano<br/>Objec\nt\nDetection"]
+    Detect --> Count["Tally\nPer-Class<br/>\nVehicle\nCounts"]
+    Count --> Annotate["Draw\nBounding\nBoxes<br/>&\\nnConfidence %"]
+    Annotate --> Dashboard["Display\nMetrics\n&<br/>Donut\nCharts"]
+```
 
 ```mermaid
 flowchart TD
@@ -92,12 +74,11 @@ flowchart LR
 
 ⟡ Requirements
 
-- Python 3.10, 3.11, or 3.12
-- Node.js 18 or higher
+*Specify requirements.*
 
 ▲ Installation
 
-
+*Installation steps.*
 
 ※ Developer
 
