@@ -59,6 +59,7 @@ flowchart TD
     M --> N["Vehicle Distribution Charts"]
     M --> O["Detection Coordinate Tables"]
 
+```
 
 ## ⬢ Technologies Used
 
