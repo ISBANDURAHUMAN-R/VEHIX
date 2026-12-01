@@ -1,25 +1,24 @@
 
 # ◈ VEHIX — Intelligent Vehicle Detection System
 
-\<p align="center">\
+<p align="center">
 &#x20; \<img src="assets/banner.png" alt="VEHIX Banner" width="100%">\
 \</p>
 
-\<p align="center">\
+<p align="center">
 &#x20; An intelligent computer vision platform for vehicle detection, classification, and traffic analytics.\
-\</p>
+</p>
 
-\<p align="center">\
-&#x20; \<a href="[https://github.com/ISBANDURAHUMAN-R/VEHIX/actions](https://github.com/ISBANDURAHUMAN-R/VEHIX/actions)">\
-&#x20;   \<img src="[https://github.com/ISBANDURAHUMAN-R/VEHIX/actions/workflows/ci.yml/badge.svg](https://github.com/ISBANDURAHUMAN-R/VEHIX/actions/workflows/ci.yml/badge.svg)" alt="CI">\
-&#x20; \</a>\
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">\
-&#x20; \<img src="[https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" alt="FastAPI">\
-&#x20; \<img src="[https://img.shields.io/badge/YOLOv8-Detection-111F68?style=for-the-badge](https://img.shields.io/badge/YOLOv8-Detection-111F68?style=for-the-badge)" alt="YOLOv8">\
-&#x20; \<img src="[https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" alt="React">\
-&#x20; \<img src="[https://img.shields.io/badge/TypeScript-Frontend-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-Frontend-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" alt="TypeScript">\
-\</p>
-
+<p align="center">
+  <a href="https://github.com/ISBANDURAHUMAN-R/VEHIX/actions">
+    <img src="https://github.com/ISBANDURAHUMAN-R/VEHIX/actions/workflows/ci.yml/badge.svg" alt="CI">
+  </a>
+  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/YOLOv8-Detection-111F68?style=for-the-badge" alt="YOLOv8">
+  <img src="https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React">
+  <img src="https://img.shields.io/badge/TypeScript-Frontend-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+</p>
 ---
 
 ## ✴︎ About
