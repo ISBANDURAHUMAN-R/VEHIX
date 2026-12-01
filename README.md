@@ -40,7 +40,7 @@ The system transforms visual input into structured detection results, annotated 
 
 ## ➴ System Architecture
 
----
+``` mermaid
 
 flowchart TD
     A["Traffic Images / Camera Frames"] --> B["FastAPI Ingestion"]
@@ -59,8 +59,6 @@ flowchart TD
     M --> N["Vehicle Distribution Charts"]
     M --> O["Detection Coordinate Tables"]
 
-    
-    ---
 
 ## ⬢ Technologies Used
 
