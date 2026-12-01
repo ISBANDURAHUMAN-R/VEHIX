@@ -2,11 +2,11 @@
 # ◈ VEHIX — Intelligent Vehicle Detection System
 
 <p align="center">
-&#x20; \<img src="assets/banner.png" alt="VEHIX Banner" width="100%">\
-\</p>
+&#x20; <img src="assets/banner.png" alt="VEHIX Banner" width="100%">
+</p>
 
 <p align="center">
-&#x20; An intelligent computer vision platform for vehicle detection, classification, and traffic analytics.\
+&#x20; An intelligent computer vision platform for vehicle detection, classification, and traffic analytics.
 </p>
 
 <p align="center">
