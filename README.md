@@ -41,6 +41,7 @@ The system transforms visual input into structured detection results, annotated 
 ## ➴ System Architecture
 
 ---
+
 flowchart TD
     A["Traffic Images / Camera Frames"] --> B["FastAPI Ingestion"]
     B --> C["Image Preprocessing"]
@@ -57,6 +58,8 @@ flowchart TD
     L --> M["React Dashboard"]
     M --> N["Vehicle Distribution Charts"]
     M --> O["Detection Coordinate Tables"]
+
+    
     ---
 
 ## ⬢ Technologies Used
